@@ -641,28 +641,142 @@ main {
 
 .kotak-riwayat {
     flex: 2 1 500px;
-    align-self: flex-start;    /* tidak ikut setinggi elemen sebelahnya */
+    align-self: flex-start;    
     background-color: var(--white);
-    padding: 35px 35px 15px;   /* bawahnya dikecilkan */
+    padding: 35px 35px 15px;   
     border-radius: 10px;
     box-shadow: var(--shadow-soft);
     border: 1px solid var(--border-color);
-    margin: -50px 20px 20px;   /* atas, kiri-kanan, bawah */
+    margin: -50px 20px 20px;  
 }
 
 /* pengalaman kerja */
+.founder2{
+    text-align: center;
+    margin-top: -20px;
+}
 
 .kotak-pengalaman {
-    flex: 2 1 500px;
+    flex:1;
     background-color: var(--white);
     padding: 50px;
     border-radius: 10px;
     box-shadow: var(--shadow-soft);
     border: 1px solid var(--border-color);
-    margin-left: 650px;
+   
     margin-right: 28px;
 }
 
 .section2 {
     margin-bottom: 20px;
 }
+
+.timeline {
+    margin: 10px 0 0 28px;
+}
+
+.timeline li:last-child {
+    padding-bottom: 0;
+}
+
+.tahun {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.timeline h3 {
+    font-size: 1rem;
+}
+
+.timeline p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+
+/* PORTOFOLIO */
+.kotak-portofolio {
+     flex: 2 1 500px;
+    background-color: var(--white);
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid var(--border-color);
+    margin-top: 20px;
+}
+
+.founder3{
+    text-align: center;
+    margin-top: -20px;
+}
+
+.contact-wrapper2 .kotak-pengalaman {
+    margin: 0;
+}
+
+.contact-wrapper2 {
+     display: flex;
+    gap: 20px;
+    margin: 0 20px;
+    align-items: flex-start;
+}
+
+.galeri{
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr 2fr;   
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.galeri img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* software skill */
+.kotak-software{
+     flex: 2 1 500px;
+    background-color: var(--white);
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid var(--border-color);
+}
+
+.logo{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;   
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.logo img {
+      width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* softskill */
+.kotak-softskill{
+    flex: 2 1 500px;
+    background-color: var(--white);
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid var(--border-color);
+}
+
+.kolom-skill {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.kolom-skill > div {
+    flex: none;
+}
+
